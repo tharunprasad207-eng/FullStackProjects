@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+h2{
+color:#333;
+}
+
+table{
+margin:auto;
+border-collapse: collapse;
+width:70%;
+background:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+}
+
+th{
+background:#007bff;
+color:white;
+}
+
+select,button{
+padding:8px;
+margin:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Student Data Dashboard</h2>
+
+Sort By:
+<select id="sortSelect">
+<option value="name">Name</option>
+<option value="date">Date</option>
+</select>
+
+Department:
+<select id="deptFilter">
+<option value="All">All</option>
+<option value="CSE">CSE</option>
+<option value="IT">IT</option>
+<option value="ECE">ECE</option>
+</select>
+
+<button onclick="filterData()">Apply</button>
+
+<br><br>
+
+<table id="studentTable">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Date</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Arun</td>
+<td>CSE</td>
+<td>2024-01-10</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Divya</td>
+<td>IT</td>
+<td>2024-02-15</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Karthik</td>
+<td>CSE</td>
+<td>2024-03-01</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Meena</td>
+<td>ECE</td>
+<td>2024-01-25</td>
+</tr>
+
+</table>
+
+<h3 id="count"></h3>
+
+<script>
+
+function filterData(){
+
+let dept=document.getElementById("deptFilter").value;
+let rows=document.querySelectorAll("#studentTable tr");
+let count=0;
+
+for(let i=1;i<rows.length;i++){
+
+let department=rows[i].cells[2].innerText;
+
+if(dept=="All" || dept==department){
+
+rows[i].style.display="";
+count++;
+
+}
+else{
+
+rows[i].style.display="none";
+
+}
+
+}
+
+document.getElementById("count").innerText="Total Students: "+count;
+
+}
+
+</script>
+
+</body>
+</html>

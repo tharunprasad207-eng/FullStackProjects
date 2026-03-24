@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<div th:if="${plan == 'Basic'}">
+    <p>Basic Access</p>
+</div>
+
+<div th:if="${plan == 'Premium'}">
+    <p>Premium Access</p>
+</div>
+
+<div th:if="${plan == 'Pro'}">
+    <p>All Access</p>
+</div>
+
+</body>
+</html>

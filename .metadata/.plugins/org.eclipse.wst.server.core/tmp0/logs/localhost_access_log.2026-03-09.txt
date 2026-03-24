@@ -1,0 +1,10 @@
+127.0.0.1 - - [09/Mar/2026:20:47:38 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:20:47:39 +0530] "GET /StudentRegistration/index.html HTTP/1.1" 200 1107
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:20:47:39 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [09/Mar/2026:20:49:29 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:20:49:29 +0530] "GET /StudentRegistration/style.css HTTP/1.1" 200 684
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:20:59:32 +0530] "GET /StudentRegistration/index.html HTTP/1.1" 200 1125
+127.0.0.1 - - [09/Mar/2026:21:15:38 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:21:15:39 +0530] "GET /StudentDashboard/dashboard.html HTTP/1.1" 200 1788
+127.0.0.1 - - [09/Mar/2026:21:20:18 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [09/Mar/2026:21:20:19 +0530] "GET /LoginSystem/login.html HTTP/1.1" 200 1754
